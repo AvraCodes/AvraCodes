@@ -11,7 +11,7 @@
 - Pursuing a **B.S. in Data Science** (IIT Madras) and a **B.Tech in IT** (University of Kalyani) — yes, both, expected 2027
 - Co-founder @ **BrewWeb Agency**
 - Past stints at **ConglomerateIT** and **CoLab**
-- Deep in a final-year project on **RAG evaluation & reliability** — because someone has to tell you when your chatbot is confidently wrong
+- Deep in a final-year project on **Mental Health Agent Zoya** — because someone has to tell you when you're tripping
 
 ### 🛠️ What I build with
 
