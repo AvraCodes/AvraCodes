@@ -24,6 +24,14 @@
 
 ### 🛠️ What I build with
 
+**Data Engineering**
+![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/-Amazon%20S3-569A31?style=flat-square&logoColor=white)
+![AWS Elasticsearch](https://img.shields.io/badge/-AWS%20Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Netflix Conductor](https://img.shields.io/badge/-Netflix%20Conductor-E50914?style=flat-square&logo=netflix&logoColor=white)
+![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
 **Data & ML**
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
